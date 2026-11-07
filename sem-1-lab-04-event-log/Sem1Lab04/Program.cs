@@ -127,7 +127,7 @@ public class Program
         string[] lines = File.ReadAllLines("event_server.log");
         LogEntry[] entries = ParseLog(lines);
         DateTime date = DateTime.Parse("2026-09-02");
-        foreach (LogEntry line in FilterByDate(ParseLog(lines), date))
+        foreach (LogEntry line in FilterByDate(entries, date))
         {
             Console.WriteLine(line.Message);
         }
