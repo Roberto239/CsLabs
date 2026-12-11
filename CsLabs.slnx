@@ -29,7 +29,15 @@
     <Project Path="sem-1-lab-07-directory-tree/Sem1Lab07.Tests/Sem1Lab07.Tests.csproj" Id="c4084afc-e454-40d4-8531-9ac4eff753b6" />
     <Project Path="sem-1-lab-07-directory-tree/Sem1Lab07/Sem1Lab07.csproj" Id="bd336ec3-495a-40ad-be7b-e31e6eeac452" />
   </Folder>
+  <Folder Name="/sem-1-lab-08-map-editor/">
+    <Project Path="sem-1-lab-08-map-editor/Sem1Lab08.Test/Sem1Lab08.Test.csproj" Id="3ab54086-1296-4c66-b43e-80daf948239a" />
+    <Project Path="sem-1-lab-08-map-editor/Sem1Lab08/Sem1Lab08.csproj" Id="7fc77cf7-49a9-4daa-bf29-4e40e116203a" />
+  </Folder>
   <Folder Name="/sem-1-prac-02-log-parse/">
     <Project Path="sem-1-prac-02-log-parse/Sem1Prac02/Sem1Prac02.csproj" Id="6694df13-ecb1-48db-bd7b-1f41606562f4" />
+  </Folder>
+  <Folder Name="/sem_1_lab_09_rpg_character/">
+    <Project Path="sem_1_lab_09_rpg_character/Sem1Lab09.Tests/Sem1Lab09.Tests.csproj" Id="89721d5e-b07c-4bcb-89e6-829f95953c5e" />
+    <Project Path="sem_1_lab_09_rpg_character/Sem1Lab09/Sem1Lab09.csproj" Id="e65b0d10-b6ce-43e8-a0ce-c50c5203b63d" />
   </Folder>
 </Solution>
