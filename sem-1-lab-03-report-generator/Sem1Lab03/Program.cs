@@ -4,7 +4,6 @@ public class Program
 {
     public static string BuildReport(string[] lines)
     {
-
         //Название ивента
         static string getEventName(string[] lines)
         {
@@ -66,7 +65,6 @@ public class Program
                     string winnerScore = line.Substring(scoreStart + 3, scoreEnd - scoreStart - 4);
                     return winnerScore;
                 }
-                break;
             }
             return "";
         }

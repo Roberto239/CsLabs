@@ -17,6 +17,18 @@
     <Project Path="sem-1-lab-04-event-log/Sem1Lab04.Tests/Sem1Lab04.Tests.csproj" Id="778643ff-6e30-4e9a-96d5-67e1e47d34e9" />
     <Project Path="sem-1-lab-04-event-log/Sem1Lab04/Sem1Lab04.csproj" Id="a4830a70-04c9-4bce-bb4b-e732f7fe757c" />
   </Folder>
+  <Folder Name="/sem-1-lab-05-save-manager/">
+    <Project Path="sem-1-lab-05-save-manager/Sem1Lab05.Tests/Sem1Lab05.Tests.csproj" Id="700a1523-e912-4008-9322-dbd77a67ef9b" />
+    <Project Path="sem-1-lab-05-save-manager/Sem1Lab05/Sem1Lab05.csproj" Id="0da90a81-e4ae-495b-aaf2-07e57d73040d" />
+  </Folder>
+  <Folder Name="/sem-1-lab-06-realtime-monitor/">
+    <Project Path="sem-1-lab-06-realtime-monitor/Sem1Lab06.Tests/Sem1Lab06.Tests.csproj" />
+    <Project Path="sem-1-lab-06-realtime-monitor/Sem1Lab06/Sem1Lab06.csproj" />
+  </Folder>
+  <Folder Name="/sem-1-lab-07-directory-tree/">
+    <Project Path="sem-1-lab-07-directory-tree/Sem1Lab07.Tests/Sem1Lab07.Tests.csproj" Id="c4084afc-e454-40d4-8531-9ac4eff753b6" />
+    <Project Path="sem-1-lab-07-directory-tree/Sem1Lab07/Sem1Lab07.csproj" Id="bd336ec3-495a-40ad-be7b-e31e6eeac452" />
+  </Folder>
   <Folder Name="/sem-1-prac-02-log-parse/">
     <Project Path="sem-1-prac-02-log-parse/Sem1Prac02/Sem1Prac02.csproj" Id="6694df13-ecb1-48db-bd7b-1f41606562f4" />
   </Folder>
