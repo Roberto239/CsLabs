@@ -33,6 +33,20 @@
     <Project Path="sem-1-lab-08-map-editor/Sem1Lab08.Test/Sem1Lab08.Test.csproj" Id="3ab54086-1296-4c66-b43e-80daf948239a" />
     <Project Path="sem-1-lab-08-map-editor/Sem1Lab08/Sem1Lab08.csproj" Id="7fc77cf7-49a9-4daa-bf29-4e40e116203a" />
   </Folder>
+  <Folder Name="/sem-1-lab-10-game-server/">
+    <Project Path="sem-1-lab-10-game-server/Sem1Lab10.Tests/Sem1Lab10.Tests.csproj" Id="29feec26-7c79-4354-8da6-9926e6a53615" />
+    <Project Path="sem-1-lab-10-game-server/Sem1Lab10/Sem1Lab10.csproj" Id="ec232126-01af-4954-938c-91680e2b77f4" />
+  </Folder>
+  <Folder Name="/sem-1-lab-11-inventory-stacks/">
+    <Project Path="sem-1-lab-11-inventory-stacks/Sem1Lab11.Tests/Sem1Lab11.Tests.csproj" Id="d9ae03e3-a6fc-4428-9366-1ef24859ad87" />
+    <Project Path="sem-1-lab-11-inventory-stacks/Sem1Lab11/Sem1Lab11.csproj" Id="b383bb74-3c9e-466d-8216-b3a834de1b03" />
+  </Folder>
+  <Folder Name="/sem-1-lab-12-game-world/">
+    <Project Path="sem-1-lab-12-game-world/IReplaySession/IReplaySession.csproj" Id="75cacc2c-0c91-4308-9706-40aeaa595fd8" />
+    <Project Path="sem-1-lab-12-game-world/ReplayScreen/ReplayScreen.csproj" Id="95415c90-4264-4523-8509-6ed2656bf98f" />
+    <Project Path="sem-1-lab-12-game-world/Sem1Lab12.Tests/Sem1Lab12.Tests.csproj" Id="3ee92ace-b29f-41a3-a3fb-a26451d49906" />
+    <Project Path="sem-1-lab-12-game-world/Sem1Lab12/Sem1Lab12.csproj" Id="277f3d7c-0f77-4359-99c2-0277fa055c55" />
+  </Folder>
   <Folder Name="/sem-1-prac-02-log-parse/">
     <Project Path="sem-1-prac-02-log-parse/Sem1Prac02/Sem1Prac02.csproj" Id="6694df13-ecb1-48db-bd7b-1f41606562f4" />
   </Folder>
